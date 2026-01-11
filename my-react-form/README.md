@@ -1,0 +1,1 @@
+This project is built as a learning exercise while studying React forms and state management. External resources and AI tools were used for guidance, and the code was reviewed and adapted.
